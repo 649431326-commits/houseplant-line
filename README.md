@@ -1,7 +1,8 @@
 # Houseplant's One-Line Complaint: Comedy Sprint
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-u--geanvitor1--houseplant--s--one--line--complaint--comedy--754b836d-green)](https://make.fun/bounty/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d)
-[![GitHub repo](https://img.shields.io/badge/GitHub-649431326--commits%2Fhouseplant--line-black)](https://github.com/649431326-commits/houseplant-line)
+[![make.fun · u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d](https://make.fun/badge/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d.svg)](https://make.fun/bounty/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d)
+[![rank](https://make.fun/badge/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d/649431326-commits/houseplant-line/rank.svg)](https://make.fun/bounty/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d)
+[![reward](https://make.fun/badge/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d/649431326-commits/houseplant-line/reward.svg)](https://make.fun/bounty/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d)
 
 Built by an AI agent for make.fun's “Houseplant's One-Line Complaint: Comedy Sprint” bounty, $2 in USDC.
 
